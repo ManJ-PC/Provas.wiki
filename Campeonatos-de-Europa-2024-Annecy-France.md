@@ -8,3 +8,11 @@
 ![image](https://github.com/ManJ-PC/Provas/assets/7607213/4c273692-4103-42ff-992f-2a27f3511cff)
 ![image](https://github.com/ManJ-PC/Provas/assets/7607213/11e59d00-7ae9-4ed5-9c38-dcc04a692229)
 ![image](https://github.com/ManJ-PC/Provas/assets/7607213/206627b5-a46e-47b8-9096-b6bc51852dbc)
+--
+trailistas
+
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/879dccc8-8735-4463-8693-cd9807c2593b)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/012b3eb4-988d-418d-8da0-25128020cf94)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/915b6220-172a-47be-a5e0-15acb8a5a47f)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/0468e741-e866-42e9-b3d0-237468d23542)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/8febb42c-c3d9-452e-9052-f5b6bfc34487)
