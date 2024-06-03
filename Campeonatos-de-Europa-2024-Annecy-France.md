@@ -25,5 +25,12 @@ trailistas
 
 
 
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/11186acd-68bb-4366-b74a-b3e10016b5cf)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/48741a72-9d3f-414a-a056-c4e85503c761)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/c1f55a27-29a5-401a-a210-5e7e584d1419)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/56801a43-275e-4192-867a-86ad5ff6a0c9)
+![image](https://github.com/ManJ-PC/Provas/assets/7607213/bb980009-955e-47f6-9f68-4d421e32d7cd)
+
+
 
 
